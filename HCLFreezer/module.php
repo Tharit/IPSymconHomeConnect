@@ -41,7 +41,7 @@ class HomeConnectLocalFreezer extends HCLDevice
         $this->ConnectParent('{C6D2AEB3-6E1F-4B2E-8E69-3A1A00246850}');
 
         // properties
-        $this->RegisterPropertyString('Topic', 'homeconnect/oven');
+        $this->RegisterPropertyString('Topic', 'homeconnect/freezer');
         $this->RegisterPropertyInteger('script', '0');
 
         // variables
@@ -89,7 +89,7 @@ class HomeConnectLocalFreezer extends HCLDevice
 
             $powerState = $this->HCLGet($state, self::UID_SETTING_POWERSTATE, self::VALUE_POWERSTATE_STANDBY);
             
-            $doorState = $this->HCLGet($state, self::UID_STATUS_DOOR_FREEZER, self::VALUE_FREEZER_DOOR_CLOSED);
+            $doorState = $this->HCLGet($state, self::UID_STATUS_DOOR_FREEZER, self::VALUE_DOOR_FREEZER_CLOSED);
 
             $this->SetValue("Power", $powerState === self::VALUE_POWERSTATE_ON ? true : false);
             $this->SetValue("Door", $doorState === self::VALUE_DOOR_FREEZER_OPEN ? true : false);
