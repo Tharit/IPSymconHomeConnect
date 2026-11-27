@@ -47,7 +47,7 @@ class HomeConnectLocalFreezer extends HCLDevice
         // variables
         $this->RegisterVariableInteger("Connected", "Connected", "", 0);
         $this->RegisterVariableBoolean("Power", "Power", "~Switch", 1);
-        $this->RegisterVariableBoolean("Door", "Door", "", 1);
+        $this->RegisterVariableBoolean("Door", "Door", "~Door", 1);
         $this->RegisterVariableString("State", "State", "", 3);
         
         $this->EnableAction("Power");
