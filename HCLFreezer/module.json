@@ -1,0 +1,14 @@
+{
+	"id": "{BEFEC5A8-C78E-4132-81B1-5B11A2EF0DAA}",
+	"name": "Home Connect Local Freezer",
+	"type": 3,
+	"vendor": "Home Connect",
+	"aliases":
+	[
+	],
+	"parentRequirements": ["{043EA491-0325-4ADD-8FC2-A30C8EEB4D3F}"],
+	"childRequirements": [],
+	"implemented": ["{7F7632D9-FA40-4F38-8DEA-C83CD4325A32}"],
+	"prefix": "HCL",
+    "url": "https://github.com/tharit/IPSymconHomeConnect"
+}
